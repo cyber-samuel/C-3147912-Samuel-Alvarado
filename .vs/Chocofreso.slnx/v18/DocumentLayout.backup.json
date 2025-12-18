@@ -1,0 +1,446 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\views\\usuarios\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\views\\usuarios\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\views\\usuarios\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\views\\usuarios\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Migrations\\20251211195007_FixDeleteBehaviorCascade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Chocofreso\\Migrations\\20251211195007_FixDeleteBehaviorCascade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\views\\empleadoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\views\\empleadoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\views\\empleadoes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\views\\empleadoes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\views\\clientes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\views\\clientes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\views\\empleadoes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\views\\empleadoes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\views\\clientes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\views\\clientes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\views\\empleadoes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\views\\empleadoes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\views\\clientes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\views\\clientes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\controllers\\empleadoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\controllers\\empleadoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\views\\empleadoes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\views\\empleadoes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\views\\clientes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\views\\clientes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\models\\chocofresocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\models\\chocofresocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\models\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\models\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\migrations\\20251211151141_clientesconuserid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\migrations\\20251211151141_clientesconuserid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Migrations\\20251211150246_ClientesConUserId.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Chocofreso\\Migrations\\20251211150246_ClientesConUserId.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|c:\\users\\usuario\\source\\repos\\chocofreso\\chocofreso\\migrations\\20251211150958_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812E5BF0-703D-440E-B82F-03BA89F11536}|Chocofreso\\Chocofreso.csproj|solutionrelative:chocofreso\\migrations\\20251211150958_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251211195007_FixDeleteBehaviorCascade.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Migrations\\20251211195007_FixDeleteBehaviorCascade.cs",
+              "RelativeDocumentMoniker": "Chocofreso\\Migrations\\20251211195007_FixDeleteBehaviorCascade.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Migrations\\20251211195007_FixDeleteBehaviorCascade.cs",
+              "RelativeToolTip": "Chocofreso\\Migrations\\20251211195007_FixDeleteBehaviorCascade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T19:50:08.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Usuarios\\Create.cshtml",
+              "RelativeDocumentMoniker": "Chocofreso\\Views\\Usuarios\\Create.cshtml",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Usuarios\\Create.cshtml",
+              "RelativeToolTip": "Chocofreso\\Views\\Usuarios\\Create.cshtml",
+              "ViewState": "AgIAAFwAAAAAMzMzMzMDwGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T19:33:05.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Usuarios\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Chocofreso\\Views\\Usuarios\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Usuarios\\Delete.cshtml*",
+              "RelativeToolTip": "Chocofreso\\Views\\Usuarios\\Delete.cshtml*",
+              "ViewState": "AgIAACwAAAAAMzMzMzMhwFMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T19:28:48.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Chocofreso\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Chocofreso\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T15:16:46.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Clientes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Chocofreso\\Views\\Clientes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Clientes\\Index.cshtml",
+              "RelativeToolTip": "Chocofreso\\Views\\Clientes\\Index.cshtml",
+              "ViewState": "AgIAAH4AAAAAmZmZmZkpwJMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T18:20:29.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Chocofreso\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Controllers\\UsuariosController.cs*",
+              "RelativeToolTip": "Chocofreso\\Controllers\\UsuariosController.cs*",
+              "ViewState": "AgIAAPsAAAAAzMzMzMwUwCEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T18:17:56.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Empleadoes\\Details.cshtml",
+              "RelativeDocumentMoniker": "Chocofreso\\Views\\Empleadoes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Empleadoes\\Details.cshtml",
+              "RelativeToolTip": "Chocofreso\\Views\\Empleadoes\\Details.cshtml",
+              "ViewState": "AgIAAEcAAAAAMjMzMzP1v14AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T18:22:11.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Empleadoes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Chocofreso\\Views\\Empleadoes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Empleadoes\\Index.cshtml",
+              "RelativeToolTip": "Chocofreso\\Views\\Empleadoes\\Index.cshtml",
+              "ViewState": "AgIAAI0AAABAMzMzMzMrwJcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T18:23:05.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Program.cs",
+              "RelativeDocumentMoniker": "Chocofreso\\Program.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Program.cs",
+              "RelativeToolTip": "Chocofreso\\Program.cs",
+              "ViewState": "AgIAACIAAAAAMjMzM/MmwDAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:14:44.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Clientes\\Details.cshtml",
+              "RelativeDocumentMoniker": "Chocofreso\\Views\\Clientes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Clientes\\Details.cshtml",
+              "RelativeToolTip": "Chocofreso\\Views\\Clientes\\Details.cshtml",
+              "ViewState": "AgIAAFMAAAAwMzMzMzMwwFkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T18:19:52.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Empleadoes\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Chocofreso\\Views\\Empleadoes\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Empleadoes\\Edit.cshtml",
+              "RelativeToolTip": "Chocofreso\\Views\\Empleadoes\\Edit.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAYwGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T18:22:31.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Clientes\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Chocofreso\\Views\\Clientes\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Clientes\\Edit.cshtml",
+              "RelativeToolTip": "Chocofreso\\Views\\Clientes\\Edit.cshtml",
+              "ViewState": "AgIAAFwAAAAAzMzMzMwEwGYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T18:20:12.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Empleadoes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Chocofreso\\Views\\Empleadoes\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Empleadoes\\Delete.cshtml",
+              "RelativeToolTip": "Chocofreso\\Views\\Empleadoes\\Delete.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAYwEwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T18:21:57.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Clientes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Chocofreso\\Views\\Clientes\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Clientes\\Delete.cshtml",
+              "RelativeToolTip": "Chocofreso\\Views\\Clientes\\Delete.cshtml",
+              "ViewState": "AgIAADUAAABA//////8XwEkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T18:19:31.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmpleadoesController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Controllers\\EmpleadoesController.cs",
+              "RelativeDocumentMoniker": "Chocofreso\\Controllers\\EmpleadoesController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Controllers\\EmpleadoesController.cs",
+              "RelativeToolTip": "Chocofreso\\Controllers\\EmpleadoesController.cs",
+              "ViewState": "AgIAANcAAAAAxszMzMzsv+AAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:22:15.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "Chocofreso\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "Chocofreso\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAMQAAACAy8zMzMwEwNsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:22:02.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "Chocofreso\\Controllers\\RolesController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "Chocofreso\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAAwNIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T18:18:29.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Empleadoes\\Create.cshtml",
+              "RelativeDocumentMoniker": "Chocofreso\\Views\\Empleadoes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Empleadoes\\Create.cshtml",
+              "RelativeToolTip": "Chocofreso\\Views\\Empleadoes\\Create.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAYwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T15:36:37.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Clientes\\Create.cshtml",
+              "RelativeDocumentMoniker": "Chocofreso\\Views\\Clientes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Views\\Clientes\\Create.cshtml",
+              "RelativeToolTip": "Chocofreso\\Views\\Clientes\\Create.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T15:36:24.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Models\\Empleado.cs",
+              "RelativeDocumentMoniker": "Chocofreso\\Models\\Empleado.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Models\\Empleado.cs",
+              "RelativeToolTip": "Chocofreso\\Models\\Empleado.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:01:00.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Chocofreso\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Models\\Cliente.cs",
+              "RelativeToolTip": "Chocofreso\\Models\\Cliente.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:00:44.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ChocofresoContext.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Models\\ChocofresoContext.cs",
+              "RelativeDocumentMoniker": "Chocofreso\\Models\\ChocofresoContext.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Models\\ChocofresoContext.cs",
+              "RelativeToolTip": "Chocofreso\\Models\\ChocofresoContext.cs",
+              "ViewState": "AgIAADMAAACgzMzMzMwiwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:01:29.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20251211151141_ClientesConUserId.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Migrations\\20251211151141_ClientesConUserId.cs",
+              "RelativeDocumentMoniker": "Chocofreso\\Migrations\\20251211151141_ClientesConUserId.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Migrations\\20251211151141_ClientesConUserId.cs",
+              "RelativeToolTip": "Chocofreso\\Migrations\\20251211151141_ClientesConUserId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAALiKwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:11:42.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20251211150958_Inicial.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Migrations\\20251211150958_Inicial.cs",
+              "RelativeDocumentMoniker": "Chocofreso\\Migrations\\20251211150958_Inicial.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Migrations\\20251211150958_Inicial.cs",
+              "RelativeToolTip": "Chocofreso\\Migrations\\20251211150958_Inicial.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA2wBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:09:58.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20251211150246_ClientesConUserId.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Migrations\\20251211150246_ClientesConUserId.cs",
+              "RelativeDocumentMoniker": "Chocofreso\\Migrations\\20251211150246_ClientesConUserId.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Chocofreso\\Chocofreso\\Migrations\\20251211150246_ClientesConUserId.cs",
+              "RelativeToolTip": "Chocofreso\\Migrations\\20251211150246_ClientesConUserId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:02:46.983Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

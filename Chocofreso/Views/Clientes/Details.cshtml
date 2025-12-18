@@ -1,0 +1,90 @@
+﻿@model Chocofreso.Models.Cliente
+@{
+    ViewData["Title"] = "Detalles del Cliente";
+}
+
+<div class="container mt-4">
+    <h1>Detalles del Cliente</h1>
+    <hr />
+
+    <div class="card">
+        <div class="card-header bg-primary text-white">
+            <h4>@Model.Nombre @Model.Apellido</h4>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-6">
+                    <dl class="row">
+                        <dt class="col-sm-5">Nombre:</dt>
+                        <dd class="col-sm-7">@Model.Nombre</dd>
+
+                        <dt class="col-sm-5">Apellido:</dt>
+                        <dd class="col-sm-7">@Model.Apellido</dd>
+
+                        <dt class="col-sm-5">Cédula:</dt>
+                        <dd class="col-sm-7">
+                            <span class="badge bg-secondary">@Model.Cedula</span>
+                        </dd>
+
+                        <dt class="col-sm-5">Teléfono:</dt>
+                        <dd class="col-sm-7">
+                            <i class="bi bi-telephone"></i> @Model.Telefono
+                        </dd>
+
+                        <dt class="col-sm-5">Email:</dt>
+                        <dd class="col-sm-7">
+                            <i class="bi bi-envelope"></i> @Model.Email
+                        </dd>
+                    </dl>
+                </div>
+
+                <div class="col-md-6">
+                    <dl class="row">
+                        <dt class="col-sm-5">Dirección:</dt>
+                        <dd class="col-sm-7">
+                            <i class="bi bi-geo-alt"></i> @Model.Direccion
+                        </dd>
+
+                        <dt class="col-sm-5">Fecha de Registro:</dt>
+                        <dd class="col-sm-7">
+                            <i class="bi bi-calendar"></i> @Model.FechaRegistro.ToString("dd/MM/yyyy HH:mm")
+                        </dd>
+
+                        <dt class="col-sm-5">Estado:</dt>
+                        <dd class="col-sm-7">
+                            @if (Model.Activo)
+                            {
+                                <span class="badge bg-success">Activo</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">Inactivo</span>
+                            }
+                        </dd>
+
+                        @if (!string.IsNullOrEmpty(Model.UserId))
+                        {
+                            <dt class="col-sm-5">Usuario del Sistema:</dt>
+                            <dd class="col-sm-7">
+                                <span class="badge bg-info">@Model.Email</span>
+                                <small class="text-muted d-block">ID: @Model.UserId</small>
+                            </dd>
+                        }
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-4">
+        <a asp-action="Edit" asp-route-id="@Model.ClienteId" class="btn btn-warning">
+            <i class="bi bi-pencil"></i> Editar
+        </a>
+        <a asp-action="Delete" asp-route-id="@Model.ClienteId" class="btn btn-danger">
+            <i class="bi bi-trash"></i> Eliminar
+        </a>
+        <a asp-action="Index" class="btn btn-secondary">
+            <i class="bi bi-arrow-left"></i> Volver al Listado
+        </a>
+    </div>
+</div>

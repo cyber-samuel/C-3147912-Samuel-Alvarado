@@ -1,0 +1,84 @@
+﻿@model Microsoft.AspNetCore.Identity.IdentityUser
+@{
+    ViewData["Title"] = "Eliminar Usuario";
+    var tieneEmpleado = ViewBag.TieneEmpleado as bool? ?? false;
+    var tieneCliente = ViewBag.TieneCliente as bool? ?? false;
+    var empleadoNombre = ViewBag.EmpleadoNombre as string;
+    var clienteNombre = ViewBag.ClienteNombre as string;
+}
+
+<div class="container mt-4">
+    <h1 class="text-danger">Eliminar Usuario</h1>
+    <h3>¿Está seguro que desea eliminar este usuario?</h3>
+
+    @if (tieneEmpleado || tieneCliente)
+    {
+        <div class="alert alert-danger" role="alert">
+            <h5><i class="bi bi-exclamation-triangle"></i> <strong>¡ADVERTENCIA IMPORTANTE!</strong></h5>
+            <p class="mb-0">Este usuario tiene registros asociados que también serán eliminados:</p>
+            <ul class="mb-0 mt-2">
+                @if (tieneEmpleado)
+                {
+                    <li><strong>Empleado:</strong> @empleadoNombre</li>
+                }
+                @if (tieneCliente)
+                {
+                    <li><strong>Cliente:</strong> @clienteNombre</li>
+                }
+            </ul>
+            <hr>
+            <p class="mb-0"><strong>Esta acción NO se puede deshacer.</strong></p>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-warning" role="alert">
+            <strong>⚠️ Advertencia:</strong> Esta acción no se puede deshacer.
+        </div>
+    }
+
+    <div class="card">
+        <div class="card-header bg-danger text-white">
+            <h4>Información del Usuario</h4>
+        </div>
+        <div class="card-body">
+            <dl class="row">
+                <dt class="col-sm-3">Email / Username:</dt>
+                <dd class="col-sm-9">
+                    <i class="bi bi-envelope"></i> @Model.Email
+                </dd>
+
+                <dt class="col-sm-3">ID del Usuario:</dt>
+                <dd class="col-sm-9">
+                    <code>@Model.Id</code>
+                </dd>
+
+                <dt class="col-sm-3">Roles Asignados:</dt>
+                <dd class="col-sm-9">
+                    @if (!string.IsNullOrEmpty(ViewBag.Roles as string))
+                    {
+                        var roles = (ViewBag.Roles as string).Split(',');
+                        foreach (var role in roles)
+                        {
+                            <span class="badge bg-primary me-1">@role.Trim()</span>
+                        }
+                    }
+                    else
+                    {
+                        <span class="text-muted">Sin roles asignados</span>
+                    }
+                </dd>
+            </dl>
+        </div>
+    </div>
+
+    <form asp-action="Delete" class="mt-3">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">
+            <i class="bi bi-trash"></i> Confirmar Eliminación
+        </button>
+        <a asp-action="Index" class="btn btn-secondary">
+            <i class="bi bi-arrow-left"></i> Cancelar
+        </a>
+    </form>
+</div>

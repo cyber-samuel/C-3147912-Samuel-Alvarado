@@ -1,0 +1,98 @@
+﻿@model Chocofreso.ViewModels.CreateUserViewModel
+@{
+    ViewData["Title"] = "Crear Usuario";
+}
+
+<div class="container mt-4">
+    <h1><i class="bi bi-person-plus"></i> Crear Usuario</h1>
+    <h4 class="text-muted">Registrar nuevo usuario en el sistema</h4>
+    <hr />
+
+    <div class="row">
+        <div class="col-md-6">
+            <form asp-action="Create">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="Email" class="control-label"></label>
+                    <input asp-for="Email" class="form-control" type="email" placeholder="ejemplo@correo.com" />
+                    <span asp-validation-for="Email" class="text-danger"></span>
+                    <small class="form-text text-muted">
+                        Este email se usará como nombre de usuario para iniciar sesión
+                    </small>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="Password" class="control-label">Contraseña</label>
+                    <input asp-for="Password" class="form-control" type="password" />
+                    <span asp-validation-for="Password" class="text-danger"></span>
+                    <small class="form-text text-muted">
+                        Debe contener al menos 6 caracteres
+                    </small>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="RoleName" class="control-label">Rol</label>
+                    <select asp-for="RoleName" class="form-control">
+                        <option value="">-- Seleccione un rol --</option>
+                        @foreach (var role in ViewBag.Roles)
+                        {
+                            <option value="@role.Name">@role.Name</option>
+                        }
+                    </select>
+                    <span asp-validation-for="RoleName" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mt-4">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="bi bi-save"></i> Crear Usuario
+                    </button>
+                    <a asp-action="Index" class="btn btn-secondary">
+                        <i class="bi bi-arrow-left"></i> Cancelar
+                    </a>
+                </div>
+            </form>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header bg-info text-white">
+                    <h5><i class="bi bi-lightbulb"></i> Información Importante</h5>
+                </div>
+                <div class="card-body">
+                    <h6 class="card-title">Roles del Sistema:</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <span class="badge bg-danger">Administrador</span>
+                            <small class="d-block text-muted">Acceso total al sistema</small>
+                        </li>
+                        <li class="mb-2">
+                            <span class="badge bg-success">Empleado</span>
+                            <small class="d-block text-muted">Personal de la empresa</small>
+                        </li>
+                        <li class="mb-2">
+                            <span class="badge bg-primary">Cliente</span>
+                            <small class="d-block text-muted">Clientes del negocio</small>
+                        </li>
+                    </ul>
+
+                    <hr>
+
+                    <h6 class="card-title">Notas:</h6>
+                    <ul>
+                        <li>El email será el nombre de usuario</li>
+                        <li>La contraseña debe ser segura</li>
+                        <li>Los roles determinan los permisos de acceso</li>
+                        <li>Para Empleados y Clientes, créelos desde sus respectivos módulos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

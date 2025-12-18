@@ -1,0 +1,61 @@
+﻿@model Microsoft.AspNetCore.Identity.IdentityRole
+@{
+    ViewData["Title"] = "Eliminar Rol";
+}
+
+<h2><i class="fas fa-trash-alt text-danger"></i> Eliminar Rol</h2>
+
+<div class="alert alert-danger">
+    <h4>¿Está seguro que desea eliminar este rol?</h4>
+    <p>Esta acción no se puede deshacer.</p>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Name</h5>
+
+        @if (ViewBag.UsersInRole != null && ((List<Microsoft.AspNetCore.Identity.IdentityUser>)ViewBag.UsersInRole).Any())
+        {
+            <div class="alert alert-warning mt-3">
+                <strong><i class="fas fa-exclamation-triangle"></i> Advertencia:</strong>
+                Hay @((List<Microsoft.AspNetCore.Identity.IdentityUser>)ViewBag.UsersInRole).Count usuario(s) asignado(s) a este rol.
+                No se puede eliminar hasta que se reasignen a otro rol.
+            </div>
+
+            <h6 class="mt-3">Usuarios asignados:</h6>
+            <ul class="list-group">
+                @foreach (var user in (List<Microsoft.AspNetCore.Identity.IdentityUser>)ViewBag.UsersInRole)
+                {
+                    <li class="list-group-item">
+                        <i class="fas fa-user"></i> @user.Email
+                    </li>
+                }
+            </ul>
+        }
+        else
+        {
+            <p class="text-success mt-3">
+                <i class="fas fa-check-circle"></i> No hay usuarios asignados. Es seguro eliminar este rol.
+            </p>
+        }
+    </div>
+</div>
+
+<form asp-action="Delete" method="post" class="mt-3">
+    <input type="hidden" asp-for="Id" />
+    @if (ViewBag.UsersInRole == null || !((List<Microsoft.AspNetCore.Identity.IdentityUser>)ViewBag.UsersInRole).Any())
+    {
+        <button type="submit" class="btn btn-danger">
+            <i class="fas fa-trash"></i> Eliminar
+        </button>
+    }
+    else
+    {
+        <button type="button" class="btn btn-danger" disabled>
+            <i class="fas fa-trash"></i> No se puede eliminar
+        </button>
+    }
+    <a asp-action="Index" class="btn btn-secondary">
+        <i class="fas fa-arrow-left"></i> Cancelar
+    </a>
+</form>
